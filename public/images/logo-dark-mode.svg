@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" fill="none">
+  <rect x="2" y="4" width="32" height="32" rx="8" fill="#157573"/>
+  <path d="M9 27L18 11L27 27H22.2L18 19.3L13.8 27H9Z" fill="#37F2EE"/>
+  <path d="M14.5 27L18 21L21.5 27H14.5Z" fill="#FFFFFF"/>
+  <text x="42" y="26" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="800" letter-spacing="-0.4" fill="#F8FAFC">Iron<tspan fill="#37F2EE">Peak</tspan></text>
+</svg>
